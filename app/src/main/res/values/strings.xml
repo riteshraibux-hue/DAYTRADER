@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DayTrader Desk</string>
+    <string name="tab_scanner">Scanner</string>
+    <string name="tab_desk">Desk</string>
+    <string name="tab_portfolio">Portfolio</string>
+    <string name="tab_copilot">AI Desk</string>
+    <string name="paper_mode_badge">PAPER SIMULATOR</string>
+    <string name="live_feed_label">LIVE MARKET</string>
+    <string name="confirm_paper_order">Confirm Paper Order</string>
+    <string name="cancel">Cancel</string>
+    <string name="execute_order">Execute Paper Order</string>
+</resources>

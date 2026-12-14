@@ -1,0 +1,6 @@
+{
+  "name": "DayTrader Desk",
+  "description": "Real-time stock paper trading simulator and AI day-trading desk powered by the 11-module day-trader-skill workflow, live Yahoo Finance charts, Monte Carlo Time Machine odds, and Gemini coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
